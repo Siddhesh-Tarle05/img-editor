@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <main>
+        <div class="Sidebar">
+            <div class="functions">
+                <i class="ri-color-filter-fill"></i>
+                <i class="ri-shapes-fill"></i>
+                 <i class="ri-text"></i>
+            </div>
+
+
+            <div class="filterSection">
+                <div class="heading">Filters</div>
+
+                <div class="filters">
+                    <div class="title">Brightness</div>
+
+
+                    <div class="slider-container">
+                        <input type="range" min="0" max="500" value="100" id="slider">
+                        <div class="slider-value" id="slider-value">100</div>
+                    </div>
+
+
+                </div>
+
+                <div class="filters">
+                    <div class="title">Contrast</div>
+                     <div class="slider-container">
+                        <input type="range" min="0" max="500" value="100" id="slider">
+                        <div class="slider-value" id="slider-value">100</div>
+                    </div>
+                </div>
+
+                <div class="filters">
+                    <div class="title">Saturation</div>
+                     <div class="slider-container">
+                        <input type="range" min="0" max="500" value="100" id="slider">
+                        <div class="slider-value" id="slider-value">100</div>
+                    </div>
+                </div>
+
+                <div class="filters">
+                    <div class="title">Blur</div>
+                     <div class="slider-container">
+                        <input type="range" min="0" max="500" value="0" id="slider">
+                        <div class="slider-value" id="slider-value">0</div>
+                    </div>
+                </div>
+
+                <div class="filters">
+                    <div class="title">Opacity</div>
+                     <div class="slider-container">
+                        <input type="range" min="0" max="500" value="100" id="slider">
+                        <div class="slider-value" id="slider-value">100</div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="shapesSection">
+                <div class="heading">Transform</div>
+                <div class="transform1">
+                    <i class="ri-anticlockwise-fill"></i>
+                    Rotate-anticlockwise
+                </div>
+
+                <div class="transform2">
+                    <i class="ri-clockwise-fill"></i>
+                    Rotate-clockwise
+                </div>
+
+                <div class="transform3">
+                    <i class="ri-flip-horizontal-fill"></i>
+                    flip horizontal
+                </div>
+
+                <div class="transform4">
+                    <i class="ri-flip-vertical-fill"></i>
+                    flip vertical
+                </div>
+
+
+
+
+            </div>
+            <div class="pencilSection">
+                <div class="heading">Text</div>
+                
+                  
+                 <div>
+                      Add-Text
+                    <input type="text" id="text" placeholder="Enter Text">
+                 </div>
+                <div class="fontSizes">
+                     <div class="slider-container">
+                        Font-size
+                        <input type="range" min="0" max="500" value="100" id="slider">
+                        <div class="slider-value" id="slider-value">100</div>
+                    </div>
+                </div>
+                <div class="colorpallete">
+                    Color
+                    <input type="color" id="colorPicker" value="#ffffff">
+                </div>
+
+            </div>
+        </div>
+        <div class="imgSection">
+           <button id="downloadBtn">Download</button>
+           <!-- <button id="crop">crop</button> -->
+            <canvas id="Canvas" width="900" height="600"></canvas>
+            <div class="pencilText">
+                <textarea name="inp" id="inp"></textarea>
+            </div>
+            <div id="Inpdiv">
+                <label for="Input" class="custom-btn">Upload Image</label>
+                <input id="Input" type="file" hidden>
+            </div>
+
+
+        </div>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
